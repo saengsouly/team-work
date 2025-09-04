@@ -27,6 +27,7 @@ function AdminDashboard() {
     </div>
   );
   // i love code
+  // i no git
 }
 
 export default AdminDashboard;
