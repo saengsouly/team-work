@@ -1,0 +1,20 @@
+
+.system {
+  background-color: #fff;
+  padding: 24px;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.system-title {
+  font-size: 20px;
+  font-weight: 600;
+  margin-bottom: 12px;
+  color: #333;
+}
+
+.system-list {
+  list-style-type: disc;
+  margin-left: 20px;
+  color: #555;
+}

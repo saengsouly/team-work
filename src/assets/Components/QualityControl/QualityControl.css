@@ -1,0 +1,32 @@
+/* QualityControl.css */
+
+/* Section container */
+section {
+  padding: 1.5rem;
+  background-color: #f3f4f6; /* light gray background */
+  border-radius: 0.5rem;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  margin-bottom: 1.5rem;
+}
+
+/* Title */
+section h2 {
+  font-size: 1.25rem;
+  font-weight: bold;
+  margin-bottom: 1rem;
+}
+
+/* List styling */
+ul {
+  list-style-type: disc;
+  padding-left: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem; /* space between list items */
+}
+
+ul li {
+  font-size: 1rem;
+  line-height: 1.5;
+  color: #1f2937; /* dark gray text */
+}
